@@ -12,4 +12,4 @@ The simulator uses https://demoengine.azurewebsites.net as a source for its mode
 
 ## Puppeteering simulation
 
-![demo-simulation](/uploads/6789928fc6ccb3bbedb70fb695e634d7/demo-simulation.png)
+![demo-simulation](/uploads/b72c9a55c73364f9170e2014fa871c51/demo-simulation.png)
