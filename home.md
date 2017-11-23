@@ -61,3 +61,11 @@ Note that the simulator respects the causal links (black lines), and conditional
 ### Layout
 
 You can drag both the transactions and the control boxes around. Additionally you can right-click on a transaction to flip it (swap the position of initiator and executor)
+
+## Example Pizza Simulation
+
+An example simulation of a Pizza Case with prefilled dialogs is provided to you.
+
+You can launch it by going to the `DEMO Simulation` submenu and choosing `Pizza Simulation`.
+
+![pizza-sim-menu](figures/pizza-sim-menu.png)
