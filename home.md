@@ -16,7 +16,7 @@ Clicking anywhere on the Pharo desktop will bring up a World menu, select the `D
 
 To clear the authentication token, you can choose `Clear credentials` from a submenu.
 
-![demo-world-menu](/figures/demo-world-menu.png)
+![demo-world-menu](figures/demo-world-menu.png)
 
 When you launch it first time it will ask you for your credentials to authenticate to Demo Academy.
 
@@ -24,7 +24,7 @@ When you launch it first time it will ask you for your credentials to authentica
 
 Once authenticated, a Model Browser will appear listing all your current enterprises, models, and their versions.
 
-![demo-model-browser](/figures/demo-model-browser.png)
+![demo-model-browser](figures/demo-model-browser.png)
 
 The browser caches the results, so if you add a new enterprise or add/change a model, please click the refresh button in the top bar.
 
@@ -50,7 +50,7 @@ If you leave text empty, then during the simulation a popup will appear asking f
 
 To launch the simulation itself, press the `Play` button and a scene will appear.
 
-![demo-simulation](/figures/demo-simulation.png)
+![demo-simulation](figures/demo-simulation.png)
 
 ### Controlling
 
