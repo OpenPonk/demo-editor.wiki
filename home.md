@@ -1,6 +1,7 @@
 # Demo Simulations
 
 The simulator uses https://demoacademy.azurewebsites.net as a source for its models and versions.
+However you don't need to have an account to try the example Pizza Case.
 
 ## Downloading
 
